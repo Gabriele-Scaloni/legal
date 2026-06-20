@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index, follow">
+<title>Legal — Privacy &amp; Termini delle app</title>
+<meta name="description" content="Informative Privacy e Termini di Utilizzo delle applicazioni di Gabriele Scaloni.">
+<style>
+  :root {
+    --bg: #0e0b16;
+    --bg2: #161122;
+    --card: #1c1530;
+    --line: #2c2440;
+    --txt: #ece8f5;
+    --muted: #a79fc0;
+    --accent: #ff6a3d;
+    --accent2: #8a6cff;
+    --maxw: 760px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--txt);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  .wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: clamp(20px, 5vw, 48px) clamp(16px, 5vw, 32px) 64px;
+  }
+  header { text-align: center; margin-bottom: 32px; }
+  .logo {
+    font-weight: 800;
+    font-size: clamp(30px, 8vw, 42px);
+    letter-spacing: -1px;
+    margin: 0;
+  }
+  .logo span { color: var(--accent); }
+  .sub { color: var(--muted); font-size: 15px; margin-top: 8px; }
+  .grid { display: flex; flex-direction: column; gap: 14px; }
+  a.app {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: var(--bg2);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px 24px;
+    text-decoration: none;
+    color: var(--txt);
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  a.app:hover { border-color: var(--accent2); transform: translateY(-2px); }
+  .app .name { font-weight: 700; font-size: 19px; margin: 0; }
+  .app .desc { color: var(--muted); font-size: 14px; margin: 2px 0 0; }
+  .app .arrow { color: var(--accent2); font-size: 22px; font-weight: 700; flex: none; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 36px;
+  }
+  footer a { color: var(--accent2); }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f6f4fb; --bg2: #ffffff; --card: #efeaf8; --line: #e0daee;
+      --txt: #1a1526; --muted: #6b6385;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="logo">Legal<span>.</span></p>
+    <p class="sub">Informative Privacy e Termini · Privacy Policies &amp; Terms</p>
+  </header>
+
+  <div class="grid">
+    <a class="app" href="due/">
+      <div>
+        <p class="name">DUE</p>
+        <p class="desc">Quiz 1 contro 1 · Privacy &amp; Termini (IT / EN)</p>
+      </div>
+      <span class="arrow">→</span>
+    </a>
+  </div>
+
+  <footer>© 2026 Gabriele Scaloni · <a href="mailto:fundrop.app@gmail.com">fundrop.app@gmail.com</a></footer>
+</div>
+</body>
+</html>
